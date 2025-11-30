@@ -1,0 +1,64 @@
+════════════════════════════════════════════════════════════
+    BaridiMob - LANCEMENT RAPIDE
+════════════════════════════════════════════════════════════
+
+📱 ÉTAPES DE LANCEMENT
+
+1. Ouvrir un terminal dans ce dossier
+
+2. Taper cette commande:
+   
+   flutter pub get
+   
+   (Appuyer sur Entrée et attendre)
+
+3. Taper cette commande:
+   
+   flutter run
+   
+   (Appuyer sur Entrée et attendre que l'app se lance)
+
+
+🔑 SE CONNECTER
+
+Identifiant: user123  (ou n'importe quel texte)
+PIN: 1234             (ou n'importe quel 4 chiffres)
+
+
+✅ ÉCRANS DISPONIBLES
+
+- Login (vous y êtes au démarrage)
+- Dashboard (après connexion)
+- Virements (cliquer sur "Virements" dans la grille)
+- Historique (cliquer sur "Mini Relevé" ou onglet "Transactions")
+- Paramètres (onglet "Profil" en bas)
+
+
+💡 ASTUCES
+
+- Le solde peut être masqué en cliquant sur l'icône œil 👁️
+- Pour un virement, utilisez un RIP qui commence par "00799999"
+  Exemple: 00799999123456789012
+- Il y a 3 bénéficiaires pré-enregistrés à sélectionner
+- 10 transactions sont mockées dans l'historique
+
+
+📚 DOCUMENTATION COMPLÈTE
+
+- README_QUICKSTART.md     → Guide rapide
+- GUIDE_DEMARRAGE.md       → Guide complet utilisateur
+- IMPLEMENTATION_SUMMARY.md → Résumé de l'implémentation
+
+
+🆘 PROBLÈME?
+
+Si erreur de compilation:
+   flutter clean
+   flutter pub get
+   flutter run
+
+
+════════════════════════════════════════════════════════════
+    C'EST PRÊT! L'APP EST COMPLÈTE ET FONCTIONNELLE! 🚀
+════════════════════════════════════════════════════════════
+
